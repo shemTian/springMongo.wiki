@@ -10,3 +10,4 @@ public InternalResourceViewResolver viewResolver() {
     resolver.setSuffix(".jsp");
     return resolver;
 }`
+``
